@@ -1,0 +1,15 @@
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\Modul4_103022430014.GeneratedMSBuildEditorConfig.editorconfig
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\Modul4_103022430014.AssemblyInfoInputs.cache
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\Modul4_103022430014.AssemblyInfo.cs
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\Modul4_103022430014.csproj.CoreCompileInputs.cache
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\Modul4_103022430014.sourcelink.json
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\bin\Debug\net10.0\Modul4_103022430014.exe
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\bin\Debug\net10.0\Modul4_103022430014.deps.json
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\bin\Debug\net10.0\Modul4_103022430014.runtimeconfig.json
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\bin\Debug\net10.0\Modul4_103022430014.dll
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\bin\Debug\net10.0\Modul4_103022430014.pdb
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\Modul4_103022430014.dll
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\refint\Modul4_103022430014.dll
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\Modul4_103022430014.pdb
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\Modul4_103022430014.genruntimeconfig.cache
+D:\Semester 4\KPL\Praktikum\Week 4\Modul4_103022430014\Modul4_103022430014\obj\Debug\net10.0\ref\Modul4_103022430014.dll
